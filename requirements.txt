@@ -1,0 +1,17 @@
+# Academic PPT revision-ledger skill — dependency guidance (scripts never install anything)
+# Required for the working core:
+python-pptx>=1.0.0
+lxml>=5.0
+
+# Strongly recommended (image validation/cropping; PDF page/font audit):
+Pillow>=10.0
+pypdf>=5.0
+
+# Optional: only needed to index .docx / .xlsx material:
+# python-docx>=1.0
+# openpyxl>=3.1
+
+# Optional external renderers (not pip packages; discovered at runtime):
+# - LibreOffice/soffice for local PDF export
+# - poppler pdftoppm or PyMuPDF for PDF page previews
+# Harness document_convert/document_render may be used by the Agent as an external bridge.

@@ -1,0 +1,29 @@
+{
+  "_notice": "MINIMAL SCHEMA EXAMPLE ONLY — NOT AN OFFICIAL CASE, NOT A PRE-GENERATED ANSWER, NOT A TEST OUTPUT. Replace the illustrative layout names, template path, material source and claims with values discovered from the real input via `inspect`.",
+  "schema": "academic-ppt.plan/1",
+  "mode": "new_from_template",
+  "plan_id": "example-minimal-plan",
+  "title": "示意：两页学术汇报",
+  "template": "relative/path/to/your-real-template.pptx",
+  "label": "minimal illustrative example",
+  "reason": "Show the smallest template-slot build shape; not derived from any official case.",
+  "constraints": {"exact_slides": 2, "max_slides": 2, "min_slides": 2, "required_roles": ["title", "question"]},
+  "sources": [
+    {"id": "S1", "path": "relative/path/to/your-material.md", "kind": "paper"}
+  ],
+  "claims": [
+    {"id": "C1", "status": "supported", "text": "示意主张：请替换为可在真实材料中定位的事实。",
+     "evidence": [{"source": "S1", "locator": "p.1 §1 ¶1 （示意定位，请替换）", "quote": "材料中的真实原句（示意引语，须替换）", "kind": "direct"}]}
+  ],
+  "slides": [
+    {"id": "s1", "role": "title", "layout": "Title Slide", "evidence_exempt": true,
+     "exemption_reason": "封面仅含题名与范围说明，无研究结论主张。",
+     "fills": [{"op": "set_text", "slot": "title", "text": "示意题名（请替换）"},
+                {"op": "set_text", "slot": "subtitle", "text": "示意副标题；此计划仅展示字段形状"}],
+     "notes": "示意讲稿：请替换为真实开场说明。"},
+    {"id": "s2", "role": "question", "layout": "Title and Content", "claim_ids": ["C1"],
+     "fills": [{"op": "set_text", "slot": "title", "text": "示意页级主张（请替换）"},
+                {"op": "set_text", "slot": "body", "paragraphs": ["示意要点一：来自真实材料的可定位事实。", "示意要点二：说明证据边界。"]}],
+     "notes": "示意讲稿：请替换为对应本页真实证据的讲解。"}
+  ]
+}
